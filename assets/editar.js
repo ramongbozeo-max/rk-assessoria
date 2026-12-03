@@ -7,7 +7,7 @@
 (function () {
   if (!/[?&]editar\b/.test(location.search)) return;
 
-  var SELETOR = "h1, h2, h3, p, li, summary, .kicker, .card span.ver, a.botao, .contato-item a, .selos li, blockquote";
+  var SELETOR = "h1, h2, h3, p, li, summary, .kicker, .card span.ver, a.botao, .valor, .numeros strong, .numeros span, .passos strong, .passos span.texto, .numero-caminho, blockquote";
   var nomeArquivo = (location.pathname.split("/").pop() || "index.html");
   if (!/\.html$/.test(nomeArquivo)) nomeArquivo = "index.html";
 
