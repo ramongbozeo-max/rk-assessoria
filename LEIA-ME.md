@@ -2,6 +2,22 @@
 
 Este guia é para quem cuida do site da RK. Não precisa saber programar. Todos os textos do site estão em arquivos de texto comuns, e você pode corrigir qualquer coisa neles.
 
+## Jeito mais fácil: editar clicando no texto
+
+1. Abra o site com `?editar` no final do endereço:
+   - Página inicial: https://ramongbozeo-max.github.io/rk-assessoria/?editar
+   - Serviços: https://ramongbozeo-max.github.io/rk-assessoria/servicos.html?editar
+2. Os textos que podem ser mudados ficam com uma borda dourada. Clique e escreva, como num documento.
+3. Quando terminar, clique em **Baixar página editada** (barra preta no rodapé). O arquivo `index.html` (ou `servicos.html`) vai para a sua pasta Downloads.
+4. Para publicar: entre em https://github.com/ramongbozeo-max/rk-assessoria, clique em **Add file** e depois em **Upload files**, arraste o arquivo baixado e clique em **Commit changes**.
+5. Em cerca de 1 minuto o site mostra a mudança.
+
+Ou simplesmente peça para o Claude: ele faz a mudança e publica.
+
+O que esse modo não muda: número do WhatsApp dos botões, links, cores e logo. Para isso, use a tabela abaixo ou peça ao Claude.
+
+As mudanças só valem depois do passo 4. Quem visita o site e coloca `?editar` só muda a própria tela, não o site.
+
 ## Os arquivos principais
 
 - **index.html**: página inicial (topo, serviços, como funciona, quem somos, cidades, dúvidas e contato).
@@ -15,7 +31,7 @@ Este guia é para quem cuida do site da RK. Não precisa saber programar. Todos 
 1. Abra a pasta `rk-assessoria`.
 2. Clique com o botão direito no arquivo que quer corrigir (por exemplo, `index.html`).
 3. Escolha **Abrir com** e depois **Bloco de Notas**.
-4. Procure o texto que quer trocar (use **Ctrl + L** no Bloco de Notas ou no VS Code, se tiver).
+4. Procure o texto que quer trocar (use **Ctrl + F** no Bloco de Notas).
 5. Troque o texto, deixando as aspas e os sinais `<` e `>` como estão.
 6. Salve com **Ctrl + S**.
 7. Para ver como ficou, dê dois cliques no arquivo `index.html`. Ele abre no navegador.
