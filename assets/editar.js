@@ -63,7 +63,7 @@
   barra.id = "rk-editor-barra";
   barra.innerHTML =
     "<span><strong>Modo de edição.</strong> Clique em qualquer texto com borda dourada e escreva. " +
-    "Não use travessão (—). Depois clique em Baixar.</span>" +
+    "Não use travessão (o traço longo). Depois clique em Baixar.</span>" +
     "<button type='button' class='secundario' id='rk-desfazer'>Desfazer tudo</button>" +
     "<button type='button' class='principal' id='rk-baixar'>Baixar página editada</button>";
   document.body.appendChild(barra);
@@ -73,8 +73,8 @@
   });
 
   document.getElementById("rk-baixar").addEventListener("click", function () {
-    if (document.body.innerText.indexOf("—") !== -1 &&
-        !confirm("Há um travessão (—) no texto. A regra da RK é não usar. Baixar mesmo assim?")) return;
+    if (document.body.innerText.indexOf("2014") !== -1 &&
+        !confirm("Há um travessão (traço longo) no texto. A regra da RK é não usar. Baixar mesmo assim?")) return;
 
     var copia = document.documentElement.cloneNode(true);
     copia.querySelectorAll("#rk-editor-barra, #rk-editor-estilo").forEach(function (n) { n.remove(); });
