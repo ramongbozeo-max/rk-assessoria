@@ -411,3 +411,43 @@ footer.rodape-site { background: #060606; color: #aaa497; padding: 60px 0 30px; 
   html { scroll-behavior: auto; }
   * { transition: none !important; }
 }
+
+/* Prova social */
+.prova ul { grid-template-columns: 1fr; }
+.prova a { color: inherit; text-decoration: none; }
+.prova a:hover strong { text-decoration: underline; }
+.prova .estrelas { color: var(--dourado-claro); letter-spacing: 2px; font-size: 1rem; display: block; }
+@media (min-width: 720px) { .prova ul { grid-template-columns: repeat(3, 1fr); } }
+
+/* CTA ao fim de cada bloco */
+.cta-bloco { margin-top: 40px; display: flex; flex-wrap: wrap; gap: 14px 20px; align-items: center; justify-content: center; text-align: center; }
+.cta-bloco p { margin: 0; color: var(--texto-suave); font-weight: 600; }
+.escuro .cta-bloco p { color: var(--texto-claro); }
+
+/* Regiões (SEO local) */
+.regioes { display: grid; gap: 22px; grid-template-columns: 1fr; }
+.regiao { background: var(--branco); border: 1px solid var(--borda); border-radius: var(--raio); padding: 28px 26px; box-shadow: var(--sombra); border-top: 4px solid var(--dourado); }
+.regiao h3 { margin-bottom: 10px; }
+.regiao p { color: var(--texto-suave); font-size: 0.97rem; }
+.regiao ul { list-style: none; padding: 0; margin: 12px 0 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.regiao li { background: var(--off); border: 1px solid var(--borda); border-radius: 999px; padding: 5px 12px; font-size: 0.9rem; font-weight: 600; color: var(--preto); }
+.regiao li.sede { background: var(--preto); color: var(--dourado-claro); border-color: var(--preto); }
+.regiao a.ver-regiao { display: inline-block; margin-top: 16px; font-weight: 800; color: var(--dourado-escuro); text-decoration: none; }
+.regiao a.ver-regiao:hover { text-decoration: underline; }
+@media (min-width: 1000px) { .regioes { grid-template-columns: repeat(3, 1fr); } }
+
+/* Separação lei x serviço */
+.lei-servico { display: grid; gap: 18px; grid-template-columns: 1fr; margin: 10px 0 30px; }
+.lei-servico > div { border-radius: var(--raio); padding: 24px 24px; }
+.lei-servico .lei { background: var(--branco); border: 1px solid var(--borda); }
+.lei-servico .servico-rk { background: var(--preto); color: var(--texto-claro); border: 1px solid var(--borda-escura); }
+.lei-servico .servico-rk h3 { color: var(--dourado-claro); }
+.lei-servico h3 { margin-bottom: 10px; }
+.lei-servico ul { margin: 0; padding-left: 18px; }
+.lei-servico li { margin-bottom: 6px; }
+@media (min-width: 720px) { .lei-servico { grid-template-columns: 1fr 1fr; } }
+@media (min-width: 1000px) { .passos.tres { grid-template-columns: repeat(3, 1fr); } }
+.outros-servicos { text-align: center; margin-top: 26px; color: var(--texto-suave); }
+.outros-servicos a { color: var(--dourado-escuro); font-weight: 700; }
+.texto-seo { max-width: 860px; margin: 0 auto 30px; color: var(--texto-suave); }
+.texto-seo p { margin: 0 0 12px; }
