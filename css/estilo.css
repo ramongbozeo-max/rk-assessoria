@@ -126,7 +126,6 @@ nav a:hover, nav a:focus-visible { color: var(--dourado-claro); border-bottom-co
 .hero h1 { color: #ffffff; }
 .hero h1 span { color: var(--dourado-claro); }
 .hero p.sub { font-size: 1.12rem; color: #d9d3c4; max-width: 620px; margin: 18px 0 28px; }
-.hero-logo { width: min(440px, 80%); margin: 0 auto; filter: drop-shadow(0 10px 30px rgba(201, 161, 74, 0.25)); }
 .selos { list-style: none; padding: 0; margin: 28px 0 0; display: flex; flex-wrap: wrap; gap: 10px 14px; }
 .selos li {
   font-size: 0.9rem;
@@ -347,8 +346,7 @@ footer .aviso { margin-top: 16px; padding-top: 16px; border-top: 1px solid rgba(
   .servico .bloco { padding: 40px 42px; }
 }
 @media (min-width: 1000px) {
-  .hero .container { grid-template-columns: 1.1fr 0.9fr; }
-  .hero-logo { margin: 0; width: 100%; }
+  .hero .container { grid-template-columns: 1fr; }
   .grade { grid-template-columns: repeat(3, 1fr); }
   .passos { grid-template-columns: repeat(4, 1fr); }
   .duas-colunas { grid-template-columns: 1.1fr 0.9fr; }
