@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ramongbozeo-max.github.io/rk-assessoria/sitemap.xml
