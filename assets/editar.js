@@ -73,7 +73,7 @@
   });
 
   document.getElementById("rk-baixar").addEventListener("click", function () {
-    if (document.body.innerText.indexOf("2014") !== -1 &&
+    if (document.body.innerText.indexOf(String.fromCharCode(8212)) !== -1 &&
         !confirm("Há um travessão (traço longo) no texto. A regra da RK é não usar. Baixar mesmo assim?")) return;
 
     var copia = document.documentElement.cloneNode(true);
